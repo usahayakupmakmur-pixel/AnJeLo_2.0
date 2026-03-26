@@ -1,0 +1,7 @@
+{
+  "name": "Remix: AnJeLo",
+  "description": "Antar jemput logistik dan ojek online nusantara.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
